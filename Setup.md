@@ -37,4 +37,4 @@ They file may look something like this:
 
 The IDs have to be seperated by semicolons(;)
 
-I think that's all? If you need help join my Discord or open an issue on GitHub! https://discord.gg/ycj7tJ5rFk
+I think that's all? If you need help join my Discord or open an issue on GitHub!
